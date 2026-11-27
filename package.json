@@ -1,0 +1,19 @@
+{
+  "name": "neon-distill",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "distill": "bun run src/cli.ts"
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "^1.6.1",
+    "@earendil-works/pi-coding-agent": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1"
+  },
+  "trustedDependencies": [
+    "protobufjs"
+  ]
+}
